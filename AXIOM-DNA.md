@@ -956,3 +956,14 @@ html,body{margin:0;padding:0;background:#f6f5f2;}
 > Function first. Then subtract. The subtraction is the beauty.
 > One bold move, purely cut, until it looks like it was always there.
 > From the street, monotonous. The essence is inside.
+
+## Task geometry precedes visual compliance
+
+Aligned edges, a correct palette and consistent typography can coexist with a
+spatial failure. A long evidence column must not dictate a neighboring map's
+height without a comparison/operating reason. Tool titles and repeated explanatory
+bands must not push the information/action pair apart. Apply
+[Decision geometry](DECISION-GEOMETRY.md): measure the task, preserve its operating
+regions, falsify the previous failure and close independent review. This is an
+addition to the existing visual language, not permission to remove authored
+artwork, a color field, a live map or necessary source qualifications.
