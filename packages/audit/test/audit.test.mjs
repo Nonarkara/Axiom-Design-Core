@@ -9,6 +9,9 @@
  *   2. --strict is the only thing that fails a build (it used to exit 1 always,
  *      while the report said "run with --strict to fail the build")
  *   3. the back and seam layers actually fire (they were brand new and unproven)
+ *   4. the vendored .non-slop instrument is out of scope, and the same bans
+ *      still fail in product code (2026-12-04: the self-audit went red on the
+ *      instrument's own counterexamples)
  *
  * ponytail: node:test, no framework, no fixtures beyond one dirty directory.
  */
@@ -16,7 +19,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { dirname, join, sep } from 'node:path';
+import { collectFiles } from '../src/scanner.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = join(here, '..', '..', '..');
@@ -42,6 +46,25 @@ function findings(layer, fileRe) {
 test('the design core passes its own audit', () => {
   const r = audit(repo);
   assert.equal(r.errors, 0, `design core must obey its own canon:\n${(r.findings || []).map((f) => `  ${f.file}:${f.line} ${f.msg}`).join('\n')}`);
+});
+
+test('the vendored .non-slop instrument is out of scope', async () => {
+  const files = (await collectFiles(repo)).map((f) => f.split(sep).join('/'));
+  assert.equal(files.filter((f) => f.includes('/.non-slop/')).length, 0);
+  assert.ok(files.some((f) => f.endsWith('/quick-start.html')), 'the template stays in scope');
+  assert.ok(files.some((f) => f.endsWith('/components.html')), 'the gallery stays in scope');
+
+  const r = audit(fixture);
+  const vendor = (r.findings || []).filter((f) => f.file.startsWith('.non-slop/'));
+  assert.equal(
+    vendor.length,
+    0,
+    `vendor counterexamples must not be findings:\n${vendor.map((f) => `  ${f.file}:${f.line} ${f.msg}`).join('\n')}`,
+  );
+  // Same family of ban, in the product fixture, is still an error.
+  // Deleting the rule to go green fails here.
+  const product = (r.findings || []).filter((f) => f.file === 'src/tells.html' && f.severity === 'error');
+  assert.ok(product.some((f) => /VibeCode purple/.test(f.msg)));
 });
 
 test('§6.2 mandates weight 700 for section labels, so 700 is not an error', () => {
