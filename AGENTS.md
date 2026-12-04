@@ -49,6 +49,15 @@ pair against `§19` instead of trusting the prose, and exits 2 on errors.
 
 **Default: Instrument.** It is the most disciplined and the hardest to cheat.
 
+### 2.1 When the audience is a *considerer*, not an operator
+
+The three modes above are the Axiom voice — disciplined, restrained, function-first. They are the right voice for operators, analysts, citizens, and readers.
+
+They are the wrong voice for an audience being asked to *trust the source* — a considerer evaluating a premium product, a reader of a museum's catalogue, a buyer comparing considered goods. That audience needs the same discipline (restraint, function-first, subtraction) but a different *register*: warm cream instead of warm grey, condensed industrial display + italic serif instead of Source Sans 3 only, hairline borders in warm grey, generous `vw`-based padding instead of fixed pixels. The Equation still holds — Function first, subtract, one Move, MoMA Law, Golden Section — but the surface *wants you to feel held*, not just looked at.
+
+That register is the **`refined-precision`** skill, at
+`dr-non-vibecoding-skills/skills/refined-precision/SKILL.md`. Reach for it when the brief is "considered / premium / warm" and stay on this core when the brief is "serious / raw / data-led." The two are siblings, not substitutes.
+
 ---
 
 ## 3. The Color Law (Thai-flag — meaning encoded)
@@ -197,3 +206,10 @@ The bans above catch decoration. These catch **provenance** — what makes a str
 ---
 
 *axiom.nonarkara.org · Non Arkaraprasertkul · Axiom X Co., Ltd. · MIT License.*
+
+<!-- non-slop:start -->
+## Design quality: Non-Slop
+Before any UI, page, dashboard, deck or visual work, read `.non-slop/AGENTS.md` and follow it.
+`STYLE.md` lists this repo's deliberate choices: it wins over every generic rule, and nothing listed there is stripped.
+Check with `node .non-slop/bin/non-slop.mjs scan .` (and `render <url>` when Playwright is installed). A different agent or person reviews; never self-review.
+<!-- non-slop:end -->

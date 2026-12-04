@@ -1,0 +1,151 @@
+{
+  "note": "These findings existed when the design law was adopted in this repository. They are a WORK QUEUE, not a clearance and not a naming. A naming has an owner, a reason, an anchor and an expiry; this file has none of those. Every entry stays here until it is fixed, or until STYLE.md names the choice on purpose (owner, reason, anchor, expiry). The gate does not fail on these, and it does fail on anything new. The key is the rule and the file, not the line: a line moves when the file is edited, and a queue that empties itself when the code shifts is not a queue.",
+  "created": "2026-12-04",
+  "tool": "non-slop",
+  "entries": [
+    {
+      "key": "accent-border-card@components.html",
+      "rule": "accent-border-card",
+      "file": "components.html",
+      "severity": "P2"
+    },
+    {
+      "key": "accent-border-card@packages/react/src/styles.css",
+      "rule": "accent-border-card",
+      "file": "packages/react/src/styles.css",
+      "severity": "P2"
+    },
+    {
+      "key": "bounce-easing@packages/react/src/tokens.ts",
+      "rule": "bounce-easing",
+      "file": "packages/react/src/tokens.ts",
+      "severity": "P2"
+    },
+    {
+      "key": "default-font@packages/audit/src/bans.mjs",
+      "rule": "default-font",
+      "file": "packages/audit/src/bans.mjs",
+      "severity": "P1"
+    },
+    {
+      "key": "default-font@packages/tailwind-preset/src/preset.mjs",
+      "rule": "default-font",
+      "file": "packages/tailwind-preset/src/preset.mjs",
+      "severity": "P1"
+    },
+    {
+      "key": "eyebrow-caps@components.html",
+      "rule": "eyebrow-caps",
+      "file": "components.html",
+      "severity": "P2"
+    },
+    {
+      "key": "eyebrow-caps@packages/react/src/styles.css",
+      "rule": "eyebrow-caps",
+      "file": "packages/react/src/styles.css",
+      "severity": "P2"
+    },
+    {
+      "key": "eyebrow-caps@quick-start.html",
+      "rule": "eyebrow-caps",
+      "file": "quick-start.html",
+      "severity": "P2"
+    },
+    {
+      "key": "eyebrow-caps@tokens.css",
+      "rule": "eyebrow-caps",
+      "file": "tokens.css",
+      "severity": "P2"
+    },
+    {
+      "key": "font-not-loaded@packages/tailwind-preset/src/preset.mjs",
+      "rule": "font-not-loaded",
+      "file": "packages/tailwind-preset/src/preset.mjs",
+      "severity": "P1"
+    },
+    {
+      "key": "glass@packages/audit/src/bans.mjs",
+      "rule": "glass",
+      "file": "packages/audit/src/bans.mjs",
+      "severity": "P1"
+    },
+    {
+      "key": "glass@packages/react/src/__tests__/tokens.test.ts",
+      "rule": "glass",
+      "file": "packages/react/src/__tests__/tokens.test.ts",
+      "severity": "P1"
+    },
+    {
+      "key": "glass@packages/react/src/tokens.ts",
+      "rule": "glass",
+      "file": "packages/react/src/tokens.ts",
+      "severity": "P1"
+    },
+    {
+      "key": "glass@packages/tailwind-preset/src/preset.mjs",
+      "rule": "glass",
+      "file": "packages/tailwind-preset/src/preset.mjs",
+      "severity": "P1"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-01.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-01.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-02.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-02.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-03.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-03.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-04.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-04.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-05.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-05.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-06.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-06.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-07.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-07.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@assets/photos/axiom-concept-08.png",
+      "rule": "heavy-image",
+      "file": "assets/photos/axiom-concept-08.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@docs/hero-banner.png",
+      "rule": "heavy-image",
+      "file": "docs/hero-banner.png",
+      "severity": "P2"
+    },
+    {
+      "key": "hype-copy@components.html",
+      "rule": "hype-copy",
+      "file": "components.html",
+      "severity": "P2"
+    }
+  ]
+}

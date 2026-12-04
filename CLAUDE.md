@@ -39,3 +39,12 @@ When in doubt, remove. The axiom is: every element earns its place.
 ## The one thing this file used to get wrong
 
 Obeying every rule here is no longer enough to look authored. The 2026 generated default *is* restraint — cream grounds, hairlines, tracked micro-labels, one muted accent. That is a description of this system. Compliance and distinction have come apart; `ANTI-TEMPLATE.md` §3 is the honest account of where they overlap and §4 is what closes the gap.
+
+<!-- non-slop:start -->
+## Design quality: Non-Slop
+@.non-slop/AGENTS.md
+@STYLE.md
+Before any UI, page, dashboard, deck or visual work, read `.non-slop/AGENTS.md` and follow it.
+`STYLE.md` lists this repo's deliberate choices: it wins over every generic rule, and nothing listed there is stripped.
+Check with `node .non-slop/bin/non-slop.mjs scan .` (and `render <url>` when Playwright is installed). A different agent or person reviews; never self-review.
+<!-- non-slop:end -->
