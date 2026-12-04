@@ -7,145 +7,169 @@
       "key": "accent-border-card@components.html",
       "rule": "accent-border-card",
       "file": "components.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "accent-border-card@packages/react/src/styles.css",
       "rule": "accent-border-card",
       "file": "packages/react/src/styles.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "bounce-easing@packages/react/src/tokens.ts",
       "rule": "bounce-easing",
       "file": "packages/react/src/tokens.ts",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "default-font@packages/audit/src/bans.mjs",
       "rule": "default-font",
       "file": "packages/audit/src/bans.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "default-font@packages/tailwind-preset/src/preset.mjs",
       "rule": "default-font",
       "file": "packages/tailwind-preset/src/preset.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@components.html",
       "rule": "eyebrow-caps",
       "file": "components.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@packages/react/src/styles.css",
       "rule": "eyebrow-caps",
       "file": "packages/react/src/styles.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@quick-start.html",
       "rule": "eyebrow-caps",
       "file": "quick-start.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@tokens.css",
       "rule": "eyebrow-caps",
       "file": "tokens.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
-      "key": "font-not-loaded@packages/tailwind-preset/src/preset.mjs",
+      "key": "font-not-loaded",
       "rule": "font-not-loaded",
       "file": "packages/tailwind-preset/src/preset.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "project"
     },
     {
       "key": "glass@packages/audit/src/bans.mjs",
       "rule": "glass",
       "file": "packages/audit/src/bans.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "glass@packages/react/src/__tests__/tokens.test.ts",
       "rule": "glass",
       "file": "packages/react/src/__tests__/tokens.test.ts",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "glass@packages/react/src/tokens.ts",
       "rule": "glass",
       "file": "packages/react/src/tokens.ts",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "glass@packages/tailwind-preset/src/preset.mjs",
       "rule": "glass",
       "file": "packages/tailwind-preset/src/preset.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-01.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-01.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-02.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-02.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-03.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-03.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-04.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-04.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-05.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-05.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-06.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-06.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-07.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-07.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@assets/photos/axiom-concept-08.png",
       "rule": "heavy-image",
       "file": "assets/photos/axiom-concept-08.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero-banner.png",
       "rule": "heavy-image",
       "file": "docs/hero-banner.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "hype-copy@components.html",
       "rule": "hype-copy",
       "file": "components.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     }
   ]
 }
