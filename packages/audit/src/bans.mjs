@@ -160,6 +160,14 @@ export const SKIP_PATTERNS = [
   /__tests__\//,
   /__mocks__\//,
   /packages\/(react|audit|tailwind-preset)\//, // self-audit skip
+  // Vendored Non-Slop instrument. Not the product. lib/colour.mjs, lib/rules.mjs
+  // and lib/render.mjs quote the hexes they detect (#fff, #6366f1, #667eea);
+  // templates/spatial-gate is a falsification fixture (border-radius:8px, #f59e0b,
+  // empty catch, a dev-server URL). Non-Slop's own scan skips this directory
+  // (scan.mjs SKIP) and quietenVendor() takes it out of every other linter,
+  // because a gate that fails on the vendor is a gate that gets switched off.
+  // Product files stay in scope. Do not widen this to a general ignore.
+  /(?:^|\/)\.non-slop(?:\/|$)/,
 ];
 
 /** Extensions to scan. */
